@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="131.454pt" height="57.498238pt" viewBox="0 0 131.454 57.498238" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-28T03:21:39.779556</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 57.498238 
+L 131.454 57.498238 
+L 131.454 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 47.52504 31.190546 
+Q 67.02714 23.087776 86.116254 15.156595 
+" style="fill: none; stroke: #8a99a6; stroke-width: 0.4; stroke-linecap: round"/>
+    <path d="M 83.528743 14.975521 
+L 86.116254 15.156595 
+L 84.418888 17.117959 
+z
+" style="fill: #8a99a6; stroke: #8a99a6; stroke-width: 0.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 47.52504 31.190546 
+Q 67.02714 39.719776 86.119499 48.069807 
+" style="fill: none; stroke: #8a99a6; stroke-width: 0.4; stroke-linecap: round"/>
+    <path d="M 84.458712 46.077375 
+L 86.119499 48.069807 
+L 83.529081 48.202978 
+z
+" style="fill: #8a99a6; stroke: #8a99a6; stroke-width: 0.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 47.52504 48.249007 
+Q 67.02714 31.617007 86.188966 15.275203 
+" style="fill: none; stroke: #8a99a6; stroke-width: 0.4; stroke-linecap: round"/>
+    <path d="M 83.671014 15.898032 
+L 86.188966 15.275203 
+L 85.176458 17.663262 
+z
+" style="fill: #8a99a6; stroke: #8a99a6; stroke-width: 0.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 47.52504 14.985007 
+Q 67.02714 23.087776 85.393528 30.718678 
+" style="fill: none; stroke: #156082; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 83.286453 28.283882 
+L 85.393528 30.718678 
+L 82.181446 30.943461 
+z
+" style="fill: #156082; stroke: #156082; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 47.52504 14.985007 
+Q 67.02714 31.617007 85.593487 47.450968 
+" style="fill: none; stroke: #156082; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 84.33658 44.486481 
+L 85.593487 47.450968 
+L 82.467753 46.677802 
+z
+" style="fill: #156082; stroke: #156082; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 47.52504 48.249007 
+Q 67.02714 39.719776 85.402453 31.683345 
+" style="fill: none; stroke: #156082; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 82.186762 31.51803 
+L 85.402453 31.683345 
+L 83.340786 34.156709 
+z
+" style="fill: #156082; stroke: #156082; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 47.52504 14.985007 
+Q 67.02714 14.985007 83.175138 14.985007 
+" style="fill: none; stroke: #0f4761; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 78.775138 12.785007 
+L 83.175138 14.985007 
+L 78.775138 17.185007 
+z
+" style="fill: #0f4761; stroke: #0f4761; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 47.52504 31.190546 
+Q 67.02714 31.190546 83.175138 31.190546 
+" style="fill: none; stroke: #0f4761; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 78.775138 28.990546 
+L 83.175138 31.190546 
+L 78.775138 33.390546 
+z
+" style="fill: #0f4761; stroke: #0f4761; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 47.52504 48.249007 
+Q 67.02714 48.249007 83.175138 48.249007 
+" style="fill: none; stroke: #0f4761; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 78.775138 46.049007 
+L 83.175138 48.249007 
+L 78.775138 50.449007 
+z
+" style="fill: #0f4761; stroke: #0f4761; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Calibri', 'Microsoft YaHei', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #0f4761" x="45.57483" y="17.111913" transform="rotate(-0 45.57483 17.111913)">frequency</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Calibri', 'Microsoft YaHei', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #0f4761" x="45.57483" y="33.301046" transform="rotate(-0 45.57483 33.301046)">intensity</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Calibri', 'Microsoft YaHei', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f4761" transform="translate(14.288768 46.189695)">time var.</text>
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Calibri', 'Microsoft YaHei', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f4761" transform="translate(6.65133 54.52932)">+ spectrum</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Calibri', 'Microsoft YaHei', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f4761" x="88.47945" y="17.095507" transform="rotate(-0 88.47945 17.095507)">pitch</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Calibri', 'Microsoft YaHei', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f4761" x="88.47945" y="33.301046" transform="rotate(-0 88.47945 33.301046)">loudness</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Calibri', 'Microsoft YaHei', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f4761" x="88.47945" y="50.289288" transform="rotate(-0 88.47945 50.289288)">timbre 音色</text>
+   </g>
+   <g id="text_7">
+    <text style="font-style: italic; font-size: 8.4px; font-family: 'Calibri', 'Microsoft YaHei', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="22.82238" y="6.433312" transform="rotate(-0 22.82238 6.433312)">physical</text>
+   </g>
+   <g id="text_8">
+    <text style="font-style: italic; font-size: 8.4px; font-family: 'Calibri', 'Microsoft YaHei', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="108.63162" y="6.433312" transform="rotate(-0 108.63162 6.433312)">perceptual</text>
+   </g>
+  </g>
+ </g>
+</svg>
